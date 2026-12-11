@@ -1,4 +1,4 @@
-# Por que fizemos assim (resumo para explicar o trabalho)
+# Por que fizemos assim 
 
 ## A ideia
 Um estado (DC) com 10 municípios e uma federal. Cada município atende sozinho, mesmo sem internet.
@@ -51,7 +51,7 @@ e máscara (`&`).
   zera os ajustes e avança o mês.
 - Os outros municípios descobrem o mês novo na próxima vez que falam com o estado e renovam o estoque.
 
-## Limites (para falar com honestidade)
+## Limites 
 - O formato das mensagens com a federal foi proposto por nós e precisa ser confirmado com o professor.
 - Atendimentos que chegam ao estado depois da virada entram no fechamento seguinte.
 - Não conseguimos conferir o cadastro de pessoas de outros estados.
